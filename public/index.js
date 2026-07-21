@@ -62,6 +62,11 @@
           '<span><strong>' + escapeHtml(config.Zelle || '') + '</strong> ' +
             '<button class="copy-btn" type="button" data-action="copy" data-value="' + escapeHtml(config.Zelle || '') + '">Copy</button></span>' +
         '</div>' +
+        '<div class="info-line">' +
+          '<span>PayPal</span>' +
+          '<span><strong>' + escapeHtml(config.PayPal || '') + '</strong> ' +
+            '<button class="copy-btn" type="button" data-action="copy" data-value="' + escapeHtml(config.PayPal || '') + '">Copy</button></span>' +
+        '</div>' +
         '<p class="muted" style="margin-top:14px;font-size:0.85rem;">Every donation earns you Chancellery points — redeemable for perks down the line.</p>' +
       '</div>' +
       '<div class="card">' +

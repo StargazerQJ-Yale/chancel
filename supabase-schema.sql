@@ -27,6 +27,7 @@ insert into config (key, value) values
   ('ClubName', 'Chancellery'),
   ('Venmo', '@your-venmo'),
   ('Zelle', 'treasurer@example.com'),
+  ('PayPal', '@jakevincentmaranghi'),
   ('Message', 'Thank you for supporting Chancellery! Every donation earns you Chancellery points, redeemable for perks down the line.'),
   ('ShowTotal', 'true'),
   ('AdminPasswordHash', 'ce66e44d720f000c762a29713ddec4e4ba98566dd6b18cb7b90c4970e13d93c6')

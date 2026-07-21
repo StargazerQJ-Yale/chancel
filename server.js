@@ -11,7 +11,7 @@ const { createClient } = require('@supabase/supabase-js');
 
 const PORT = process.env.PORT || 4247;
 const PUBLIC_DIR = path.join(__dirname, 'public');
-const PUBLIC_CONFIG_KEYS = ['ClubName', 'Venmo', 'Zelle', 'Message', 'ShowTotal'];
+const PUBLIC_CONFIG_KEYS = ['ClubName', 'Venmo', 'Zelle', 'PayPal', 'Message', 'ShowTotal'];
 
 if (!process.env.SUPABASE_URL || !process.env.SUPABASE_SECRET_KEY) {
   console.error('\nMissing SUPABASE_URL / SUPABASE_SECRET_KEY in .env — see SETUP.md.\n');

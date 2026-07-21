@@ -253,6 +253,8 @@
       '<input id="cfgVenmo" value="' + escapeHtml(c.Venmo || '') + '">' +
       '<label>Zelle</label>' +
       '<input id="cfgZelle" value="' + escapeHtml(c.Zelle || '') + '">' +
+      '<label>PayPal</label>' +
+      '<input id="cfgPayPal" value="' + escapeHtml(c.PayPal || '') + '">' +
       '<label>Message shown on donate page</label>' +
       '<textarea id="cfgMessage" rows="3">' + escapeHtml(c.Message || '') + '</textarea>' +
       '<label><input type="checkbox" id="cfgShowTotal" style="width:auto;display:inline-block;" ' + (String(c.ShowTotal).toLowerCase() !== 'false' ? 'checked' : '') + '> Show total raised on public page</label>' +
@@ -280,6 +282,7 @@
       ClubName: document.getElementById('cfgName').value.trim(),
       Venmo: document.getElementById('cfgVenmo').value.trim(),
       Zelle: document.getElementById('cfgZelle').value.trim(),
+      PayPal: document.getElementById('cfgPayPal').value.trim(),
       Message: document.getElementById('cfgMessage').value.trim(),
       ShowTotal: document.getElementById('cfgShowTotal').checked ? 'true' : 'false'
     };
